@@ -923,7 +923,7 @@
                                header_new_section_appointment_item">
 
                         <a
-                            href="appointment.php"
+                            href="/appointment"
                             class="header_new_section_appointment">
 
                             <i class="bi bi-calendar3"></i>

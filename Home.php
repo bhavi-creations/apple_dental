@@ -253,7 +253,7 @@
                 <div class="d-flex flex-wrap align-items-center justify-content-center gap-3 gap-sm-4 pt-2">
                     
                     Button 1
-                    <a href="appointment.php" class="btn-link-custom btn-link-danger fs-5">
+                    <a href="/appointment" class="btn-link-custom btn-link-danger fs-5">
                         Book an Appointment <i class="bi bi-arrow-right ms-2"></i>
                     </a>
 
@@ -436,7 +436,7 @@
                     <div class="index_into_section_actions">
 
 
-                        <a href="appointment.php"
+                        <a href="/appointment"
                            class="index_into_section_action
                                   index_into_section_action_red">
 
