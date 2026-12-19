@@ -4,7 +4,7 @@ $host = 'localhost';
 if ($_SERVER['SERVER_NAME'] == 'localhost') {
     $user = "root";
     $pass = "";
-    $db = "appledental";
+    $db = "appledental ";
 } else {
     $user = "appledentalspecialities";
     $pass = "aR6HPpKhxuyNlGcaZucfhPqCV";
